@@ -1,0 +1,7 @@
+FreeSimpleGUI
+streamlit
+click
+typer
+fpdf2
+qrcode[pil]
+pandas

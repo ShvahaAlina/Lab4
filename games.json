@@ -1,0 +1,30 @@
+[
+    {
+        "title": "Resident Evil",
+        "description": "famous survival horror franchise by Capcom about dangerous viral outbreaks and biological weapons created by the shady Umbrella Corporation",
+        "playtime": null,
+        "characters": [
+            {
+                "name": "Leon S. Kennedy",
+                "description": "A former Raccoon City rookie cop turned U.S. government agent and widely considered the most popular character in the series."
+            }
+        ]
+    },
+    {
+        "title": "ASPHALT",
+        "description": "races",
+        "playtime": null,
+        "characters": []
+    },
+    {
+        "title": "minecraft",
+        "description": "",
+        "playtime": null,
+        "characters": [
+            {
+                "name": "Стів",
+                "description": "ГГ"
+            }
+        ]
+    }
+]
